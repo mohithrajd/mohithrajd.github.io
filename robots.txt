@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mohithrajd.github.io/sitemap.xml
